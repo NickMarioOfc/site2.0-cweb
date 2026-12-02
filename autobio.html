@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autobiográfico</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+}
+.header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.logo { font-size: 1.5rem; font-weight: bold; }
+.nav {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-align: center;
+  gap: .5rem;
+}
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: .65rem .9rem;
+  background-color: #34495e;
+  border-radius: 4px;
+  transition: background-color .3s;
+}
+.nav a:hover { background-color: #496579; }
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+.titulo { text-align: center; margin: .5rem 0 2rem; }
+.titulo h1 { font-size: 2rem; color: #2c3e50; margin-bottom: .5rem; }
+.titulo p { color: #666; }
+.card, .info, .conteudo {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+}
+.cards { display: flex; flex-direction: column; gap: 1.5rem; }
+.card { text-align: left; }
+.card h2, h2 { color: #2c3e50; }
+p { margin: .5rem 0 1rem; }
+.numero {
+  display: inline-block;
+  background: #2c3e50;
+  color: white;
+  padding: .3rem .7rem;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-bottom: .8rem;
+}
+.pergunta { color: #2c3e50; font-size: 1.15rem; margin-bottom: 1rem; }
+.resposta {
+  background: #f4f4f9;
+  border-left: 4px solid #2c3e50;
+  padding: 1rem;
+  border-radius: 4px;
+  color: #444;
+}
+.botao, .info a, .botao-voltar {
+  display: inline-block;
+  color: white;
+  background: #2c3e50;
+  text-decoration: none;
+  border: 0;
+  border-radius: 5px;
+  padding: .7rem 1rem;
+  margin-top: .7rem;
+  font-weight: bold;
+  transition: background-color .3s;
+}
+.botao:hover, .info a:hover, .botao-voltar:hover { background: #496579; }
+.imagem-trabalho { width: 100%; max-width: 220px; height: auto; border-radius: 8px; }
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+hr { border: 0; border-top: 1px solid #d8dce3; margin: 1.5rem auto; }
+@media (min-width: 600px) {
+  .header { flex-direction: row; justify-content: space-between; padding: 1rem 2rem; }
+  .nav { flex-direction: row; justify-content: center; width: auto; }
+  .nav a { background: transparent; }
+  .cards { flex-direction: row; flex-wrap: wrap; }
+  .card { flex: 1 1 calc(50% - 1.5rem); }
+}
+@media (min-width: 900px) {
+  .header { padding: 1rem 3rem; }
+  .titulo h1 { font-size: 2.7rem; }
+}
+
+.conteudo { text-align: center; }
+.conteudo h1 { color: #2c3e50; margin-bottom: 1rem; }
+.conteudo h2 { margin-top: 1.8rem; margin-bottom: .5rem; }
+.conteudo p { background: #f4f4f9; padding: 1rem; border-radius: 6px; line-height: 1.8; }
+
+
+/* Cursor do Homem-Aranha somente nos botões */
+.botao, .info a, .botao-voltar, .nav a {
+  cursor: url("miranha.png") 16 16, pointer;
+}
+.botao:focus-visible, .info a:focus-visible,
+.botao-voltar:focus-visible, .nav a:focus-visible {
+  outline: 3px solid #7f8fa6;
+  outline-offset: 3px;
+}
+/* O efeito escuro fica restrito ao retângulo de cada opção */
+.botao, .info a, .botao-voltar, .nav a {
+  transition: background-color .2s ease, filter .2s ease;
+}
+.botao:hover, .info a:hover, .botao-voltar:hover, .nav a:hover {
+  background-color: #1b2836 !important;
+  filter: brightness(.82);
+}
+.botao:active, .info a:active, .botao-voltar:active, .nav a:active {
+  background-color: #17212b !important;
+  filter: brightness(.72);
+}
+@media (hover: none) {
+  .botao:active, .info a:active, .botao-voltar:active, .nav a:active {
+    background-color: #17212b !important;
+    filter: brightness(.72);
+  }
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="logo">Autobiográfico</div>
+  <nav class="nav"><a href="index.html">Início</a>
+<a href="autobio.html">Autobiográfico</a>
+<a href="xadrez.html">Xadrez</a>
+<a href="mma.html">MMA</a>
+<a href="entrevista%20html/index.html">Entrevista</a></nav>
+</header>
+<main class="container">
+<section class="conteudo">
+<h1>PERFIL AUTOBIOGRÁFICO</h1>
+
+    <hr>
+
+    <!-- SOBRE MIM -->
+    <h2>Sobre Mim</h2>
+
+    <p>
+        Meu nome é <strong>Nicolas Berbelheri Valadão</strong>, tenho
+        <mark>15 anos</mark> e moro na cidade de Salto,
+        no interior do estado de São Paulo, pertencente à Região Metropolitana de Sorocaba.
+        Atualmente, sou estudante do curso técnico do
+        <b>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo — Campus Salto</b>.
+    </p>
+
+    <!-- ROTINA -->
+    <h2>Hábitos & Rotina</h2>
+
+    <p>
+        Minha rotina é bastante organizada. Chego em casa por volta das sete e meia da noite
+        <br>
+        e normalmente durmo às onze horas, priorizando entre
+        <ins>7 a 8 horas de sono</ins>.
+        Tenho o hábito de tomar café com leite quente antes de dormir.
+        Além disso, dedico parte do meu tempo aos estudos,
+        especialmente assuntos <i>bíblicos</i> e filosóficos.
+    </p>
+
+    <!-- VIDA PESSOAL -->
+    <h2>Vida Pessoal</h2>
+
+    <p>
+        Sou protestante e procuro sempre <em>compartilhar</em>
+        a palavra de Deus quando sinto isso em meu coração.
+        Tenho um sono tranquilo, acordo disposto todos os dias
+        e não sofro com estresse ou cansaço.
+        No meu último check-up de saúde,
+        <small>nenhum problema foi identificado.</small>
+    </p>
+
+    <!-- PERSONALIDADE -->
+    <h2>Personalidade</h2>
+
+    <p>
+        Considero-me uma pessoa calma, que evita conflitos e não procura criar inimizades.
+        Acredito que viver dessa forma contribui para minha felicidade e paz interior.
+        Também gosto de desenvolver minhas habilidades,
+        principalmente na luta, no desenho e em ser alguém bom.
+        Se houver desafios,
+        que sejam apenas nos treinos e na vida cristã.
+    </p>
+
+    <!-- FINAL -->
+    <h3>Fim da Autobiografia</h3>
+</section>
+<a class="botao-voltar" href="index.html">Voltar ao início</a>
+</main>
+<footer class="footer">Autobiográfico</footer>
+</body>
+</html>
